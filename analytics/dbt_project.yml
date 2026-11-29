@@ -11,13 +11,13 @@ models:
     +persist_docs:
       relation: true
       columns: true
-    staging: 
+    staging:
       +materialized: view
       +schema: staging
-    intermediate: 
+    intermediate:
       +materialized: view
       +schema: intermediate
-    marts: 
+    marts:
       +materialized: table
       +schema: marts
 
@@ -28,3 +28,5 @@ seeds:
 # Variáveis
 vars:
   job_title: activation
+flags:
+  require_generic_test_arguments_property: true
