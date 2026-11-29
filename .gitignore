@@ -1,0 +1,7 @@
+.venv
+
+.vscode/
+
+uv.lock
+
+__init__.py
