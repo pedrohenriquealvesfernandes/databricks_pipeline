@@ -24,3 +24,7 @@ models:
 seeds:
   analytics:
     +schema: seeds
+
+# Variáveis
+vars:
+  job_title: activation
