@@ -33,7 +33,7 @@ cleaned AS (
         search_term,
         search_location,
         {% for keyword in extension_keywords -%}
-        ARRAY_CONTAINS(job_extensions, "{{keyword}}") AS {{keyword | lower | replace(' ', "_")}} 
+        ARRAY_CONTAINS(job_extensions, "{{keyword}}") AS has_{{minusculo_hifen(keyword)}} 
         {{- "," if not loop.last}}
         {% endfor %} 
     FROM parsed

@@ -1,4 +1,4 @@
-/* Criação de variável */
+{# Criação de variável #}
 {% set roles  = ['data analyst', 'data engineer','data scientist'] -%} 
 
 {% for role in roles %}
