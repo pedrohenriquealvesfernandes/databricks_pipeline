@@ -7,3 +7,5 @@ uv.lock
 __init__.py
 
 logs/
+
+dbt_packages/
